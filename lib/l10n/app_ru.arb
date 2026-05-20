@@ -1,0 +1,9 @@
+{
+    "@@locale": "ru",
+    "settings": "Настройки",
+    "@settings": {},
+    "themeLight": "Светлый",
+    "@themeLight": {},
+    "themeDark": "Темный",
+    "@themeDark": {}
+}

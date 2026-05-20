@@ -1,0 +1,9 @@
+{
+    "@@locale": "en",
+    "settings": "Settings",
+    "@settings": {},
+    "themeLight": "Light",
+    "@themeLight": {},
+    "themeDark": "Dark",
+    "@themeDark": {}
+}
